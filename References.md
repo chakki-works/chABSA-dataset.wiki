@@ -23,7 +23,7 @@
   * evaluation: f1 (micro-averaging)
 * Slot2
   * task: Target Detection
-  * model: dictionary ({"category": "word"}), it is made from training data. Search category by using dictionary, and the first match one is used. If the target does not exist, return the NULL.
+  * model: dictionary ({"category": "word"}), it is made from opinions of training data. Search category by using dictionary, and the first match one is used. If the target does not exist, return the NULL.
   * evaluation: f1 (micro-averaging),  discards NULL targets.
 * Slot3:
   * task: Sentiment (0/1 prediction)
