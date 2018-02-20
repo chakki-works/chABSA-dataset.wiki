@@ -30,6 +30,14 @@
   * feature: 1,000 most frequent unigrams of the training data excluding stop-words + index of E&A cateogry
   * accuracy (number of correctly predicted polarity of the (gold) aspect categories / total number of the gold aspect categories)
 
+Baseline scores
+
+|       | SemEval-2016: Restaurant(EN) | chABSA-dataset |
+|-------|------------------------------|----------------|
+| Slot1 | 59.928 (best: 73.031)        | 44.772         |
+| Slot2 | 44.071(best: 72.34)          | 15.256         |
+| Slot3 | 76.484(best: 88.126)         | 75.886         |
+
 ## References
 
 * [Aspect based sentiment analysis](https://www.semanticscholar.org/paper/Aspect-Based-Sentiment-Analysis-Pavlopoulos/cd84e1e9890c5e10088376b56796718f79fa7e61?tab=abstract)
