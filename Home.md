@@ -34,9 +34,18 @@ Baseline scores
 
 |       | SemEval-2016: Restaurant(EN) | chABSA-dataset |
 |-------|------------------------------|----------------|
-| Slot1 | 59.928 (best: 73.031)        | 44.772         |
-| Slot2 | 44.071(best: 72.34)          | 15.256         |
-| Slot3 | 76.484(best: 88.126)         | 75.886         |
+| Slot1 | 59.928        | 44.772         |
+| Slot2 | 44.071        | 15.256         |
+| Slot3 | 76.484        | 75.886         |
+
+Best model Score
+
+|       | SemEval-2016: Restaurant(EN) | chABSA-dataset |
+|-------|------------------------------|----------------|
+| Slot1 | 73.031        | ?         |
+| Slot2 | 72.34         | ?         |
+| Slot3 | 88.126        | ?         |
+
 
 ## References
 
