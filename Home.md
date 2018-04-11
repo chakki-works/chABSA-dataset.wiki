@@ -9,7 +9,7 @@
   * Predict: opinion target
   * ex: "The food is delicious", where is the FOOD#QUALITY? => "food"
 * Slot3
-  * Given: sentence, E#A label, opinion target (from Slot1, Slot2)
+  * Given: sentence, E#A label
   * Predict: polarity
   * ex: "The food is delicious", what is the polarity for "food" / FOOD#QUALITY? => "positive"
 
